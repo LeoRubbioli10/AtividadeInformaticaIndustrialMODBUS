@@ -27,6 +27,9 @@ class ClienteMODBUS():
         Retorna o valor lido ou None em caso de falha.
         """
         # Holding Register (função 03)
+
+        # teste
+
         if tipo == 1:
             resp = self._cliente.read_holding_registers(address=addr, count=1, device_id=1)
             if resp and not resp.isError():
